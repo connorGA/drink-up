@@ -1,0 +1,577 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		B3CB003E2E3D20B200E31CA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B3CB00252E3D20B000E31CA1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B3CB002C2E3D20B100E31CA1;
+			remoteInfo = "Drink Up";
+		};
+		B3CB00482E3D20B200E31CA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B3CB00252E3D20B000E31CA1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B3CB002C2E3D20B100E31CA1;
+			remoteInfo = "Drink Up";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B3CB002D2E3D20B100E31CA1 /* Drink Up.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Drink Up.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3CB003D2E3D20B200E31CA1 /* Drink UpTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Drink UpTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3CB00472E3D20B200E31CA1 /* Drink UpUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Drink UpUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B3CB002F2E3D20B100E31CA1 /* Drink Up */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Drink Up";
+			sourceTree = "<group>";
+		};
+		B3CB00402E3D20B200E31CA1 /* Drink UpTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Drink UpTests";
+			sourceTree = "<group>";
+		};
+		B3CB004A2E3D20B200E31CA1 /* Drink UpUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Drink UpUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B3CB002A2E3D20B100E31CA1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3CB003A2E3D20B200E31CA1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3CB00442E3D20B200E31CA1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B3CB00242E3D20B000E31CA1 = {
+			isa = PBXGroup;
+			children = (
+				B3CB002F2E3D20B100E31CA1 /* Drink Up */,
+				B3CB00402E3D20B200E31CA1 /* Drink UpTests */,
+				B3CB004A2E3D20B200E31CA1 /* Drink UpUITests */,
+				B3CB002E2E3D20B100E31CA1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B3CB002E2E3D20B100E31CA1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B3CB002D2E3D20B100E31CA1 /* Drink Up.app */,
+				B3CB003D2E3D20B200E31CA1 /* Drink UpTests.xctest */,
+				B3CB00472E3D20B200E31CA1 /* Drink UpUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B3CB002C2E3D20B100E31CA1 /* Drink Up */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B3CB00512E3D20B200E31CA1 /* Build configuration list for PBXNativeTarget "Drink Up" */;
+			buildPhases = (
+				B3CB00292E3D20B100E31CA1 /* Sources */,
+				B3CB002A2E3D20B100E31CA1 /* Frameworks */,
+				B3CB002B2E3D20B100E31CA1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B3CB002F2E3D20B100E31CA1 /* Drink Up */,
+			);
+			name = "Drink Up";
+			packageProductDependencies = (
+			);
+			productName = "Drink Up";
+			productReference = B3CB002D2E3D20B100E31CA1 /* Drink Up.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B3CB003C2E3D20B200E31CA1 /* Drink UpTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B3CB00542E3D20B200E31CA1 /* Build configuration list for PBXNativeTarget "Drink UpTests" */;
+			buildPhases = (
+				B3CB00392E3D20B200E31CA1 /* Sources */,
+				B3CB003A2E3D20B200E31CA1 /* Frameworks */,
+				B3CB003B2E3D20B200E31CA1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B3CB003F2E3D20B200E31CA1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B3CB00402E3D20B200E31CA1 /* Drink UpTests */,
+			);
+			name = "Drink UpTests";
+			packageProductDependencies = (
+			);
+			productName = "Drink UpTests";
+			productReference = B3CB003D2E3D20B200E31CA1 /* Drink UpTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B3CB00462E3D20B200E31CA1 /* Drink UpUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B3CB00572E3D20B200E31CA1 /* Build configuration list for PBXNativeTarget "Drink UpUITests" */;
+			buildPhases = (
+				B3CB00432E3D20B200E31CA1 /* Sources */,
+				B3CB00442E3D20B200E31CA1 /* Frameworks */,
+				B3CB00452E3D20B200E31CA1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B3CB00492E3D20B200E31CA1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B3CB004A2E3D20B200E31CA1 /* Drink UpUITests */,
+			);
+			name = "Drink UpUITests";
+			packageProductDependencies = (
+			);
+			productName = "Drink UpUITests";
+			productReference = B3CB00472E3D20B200E31CA1 /* Drink UpUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B3CB00252E3D20B000E31CA1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					B3CB002C2E3D20B100E31CA1 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					B3CB003C2E3D20B200E31CA1 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B3CB002C2E3D20B100E31CA1;
+					};
+					B3CB00462E3D20B200E31CA1 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B3CB002C2E3D20B100E31CA1;
+					};
+				};
+			};
+			buildConfigurationList = B3CB00282E3D20B000E31CA1 /* Build configuration list for PBXProject "Drink Up" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B3CB00242E3D20B000E31CA1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B3CB002E2E3D20B100E31CA1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B3CB002C2E3D20B100E31CA1 /* Drink Up */,
+				B3CB003C2E3D20B200E31CA1 /* Drink UpTests */,
+				B3CB00462E3D20B200E31CA1 /* Drink UpUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B3CB002B2E3D20B100E31CA1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3CB003B2E3D20B200E31CA1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3CB00452E3D20B200E31CA1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B3CB00292E3D20B100E31CA1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3CB00392E3D20B200E31CA1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3CB00432E3D20B200E31CA1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B3CB003F2E3D20B200E31CA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B3CB002C2E3D20B100E31CA1 /* Drink Up */;
+			targetProxy = B3CB003E2E3D20B200E31CA1 /* PBXContainerItemProxy */;
+		};
+		B3CB00492E3D20B200E31CA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B3CB002C2E3D20B100E31CA1 /* Drink Up */;
+			targetProxy = B3CB00482E3D20B200E31CA1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B3CB004F2E3D20B200E31CA1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B3CB00502E3D20B200E31CA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B3CB00522E3D20B200E31CA1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				PROVISIONING_PROFILE_SPECIFIER = "Drink Up App Store Profile";
+				CODE_SIGN_IDENTITY = "iPhone Distribution: Connor Cappello (3ZZSLC34FQ)";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Drink Up/Preview Content\"";
+				DEVELOPMENT_TEAM = 3ZZSLC34FQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "We send friendly water reminders between friends to help you stay hydrated. No personal data is collected or stored.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.connor.Drink-Up";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B3CB00532E3D20B200E31CA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				PROVISIONING_PROFILE_SPECIFIER = "Drink Up App Store Profile";
+				CODE_SIGN_IDENTITY = "iPhone Distribution: Connor Cappello (3ZZSLC34FQ)";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Drink Up/Preview Content\"";
+				DEVELOPMENT_TEAM = 3ZZSLC34FQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "We send friendly water reminders between friends to help you stay hydrated. No personal data is collected or stored.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.connor.Drink-Up";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B3CB00552E3D20B200E31CA1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Manual;
+				PROVISIONING_PROFILE_SPECIFIER = "Drink Up App Store Profile";
+				CODE_SIGN_IDENTITY = "iPhone Distribution: Connor Cappello (3ZZSLC34FQ)";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZZSLC34FQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.connor.Drink-UpTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Drink Up.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Drink Up";
+			};
+			name = Debug;
+		};
+		B3CB00562E3D20B200E31CA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Manual;
+				PROVISIONING_PROFILE_SPECIFIER = "Drink Up App Store Profile";
+				CODE_SIGN_IDENTITY = "iPhone Distribution: Connor Cappello (3ZZSLC34FQ)";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZZSLC34FQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.connor.Drink-UpTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Drink Up.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Drink Up";
+			};
+			name = Release;
+		};
+		B3CB00582E3D20B200E31CA1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Manual;
+				PROVISIONING_PROFILE_SPECIFIER = "Drink Up App Store Profile";
+				CODE_SIGN_IDENTITY = "iPhone Distribution: Connor Cappello (3ZZSLC34FQ)";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZZSLC34FQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.connor.Drink-UpUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Drink Up";
+			};
+			name = Debug;
+		};
+		B3CB00592E3D20B200E31CA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Manual;
+				PROVISIONING_PROFILE_SPECIFIER = "Drink Up App Store Profile";
+				CODE_SIGN_IDENTITY = "iPhone Distribution: Connor Cappello (3ZZSLC34FQ)";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZZSLC34FQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.connor.Drink-UpUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Drink Up";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B3CB00282E3D20B000E31CA1 /* Build configuration list for PBXProject "Drink Up" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3CB004F2E3D20B200E31CA1 /* Debug */,
+				B3CB00502E3D20B200E31CA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B3CB00512E3D20B200E31CA1 /* Build configuration list for PBXNativeTarget "Drink Up" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3CB00522E3D20B200E31CA1 /* Debug */,
+				B3CB00532E3D20B200E31CA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B3CB00542E3D20B200E31CA1 /* Build configuration list for PBXNativeTarget "Drink UpTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3CB00552E3D20B200E31CA1 /* Debug */,
+				B3CB00562E3D20B200E31CA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B3CB00572E3D20B200E31CA1 /* Build configuration list for PBXNativeTarget "Drink UpUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3CB00582E3D20B200E31CA1 /* Debug */,
+				B3CB00592E3D20B200E31CA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B3CB00252E3D20B000E31CA1 /* Project object */;
+}
